@@ -1,11 +1,11 @@
 # base-component-haicc
 
-The haicc component: the mrepo a host or a node is managed with, a set of packages and an empty main.
+The haicc component: the mrepo a host or a peer is managed with, a set of packages and an empty main.
 
 A component is several packages deployed together, with nothing in `main`.
 This one makes the haicc mrepo: it can deploy other mrepos, it is service
 managed, and it can be addressed at a position and pass commands on.
-As a host it makes swarms and their nodes with the `swarm` protocol;
+As a host it makes swarms and their peers with the `swarm` protocol;
 applications and demos are deployed on top of it and bring the
 structures in `main`.
 
